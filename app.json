@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "ProyekAkhir2",
+    "slug": "ProyekAkhir2",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "proyekakhir",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.randuludulll.ProyekAkhir2"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font"
+    ],
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "d73827b3-bd40-4572-8f19-52d5b6af582e"
+      }
+    },
+    "owner": "randuludulll"
+  }
+}
